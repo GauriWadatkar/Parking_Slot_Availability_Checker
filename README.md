@@ -26,9 +26,7 @@ It exposes REST APIs and includes a simple Tailwind CSS dashboard to visualize a
   - [Unparking Workflow](#unparking-workflow)
 - [Testing](#testing)
 - [Future Enhancements](#future-enhancements)
-- [License](#license)
-- [Author](#author)
-
+  
 ---
 
 ## Overview
